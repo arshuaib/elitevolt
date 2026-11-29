@@ -7,7 +7,7 @@
     <atom:link href="https://elitevoltsystems.com/merchant-feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <g:id>p1</g:id>
-      <g:title>M600X Solar Kit</g:title>
+      <g:title>M600X Solar Light Kit</g:title>
       <g:description>12W solar home system, 4 lamps, USB, 5200mAh battery.</g:description>
       <link>https://elitevoltsystems.com/products/m600x-solar-kit.html</link>
       <g:image_link>https://elitevoltsystems.com/images/M600X.jpeg</g:image_link>
@@ -23,7 +23,7 @@
     <item>
       <g:id>p2</g:id>
       <g:title>Lumn Home 840</g:title>
-      <g:description>LUMN Home 840lm delivers four high-intensity LED bulbs, ensuring every corner stays bright. Built with MPPT solar charging, wireless switches, and pay-go compatibility, it offers modern energy solutions for off-grid communities.Up to 10 hours of lighting at full brightness Four 210-lumen LED lamps with 3 brightness settings 12W solar panel &amp; 40Wh battery for efficient energy storage</g:description>
+      <g:description>LUMN Home 840lm is an off-grid solar lighting and power solution built for homes, shared spaces, and areas with limited or no grid electricity. Delivers four high-intensity LED bulbs, ensuring every corner stays bright. Built with MPPT solar charging, wireless switches, and pay-go compatibility, it offers modern energy solutions for off-grid communities.Up to 10 hours of lighting at full brightness Four 210-lumen LED lamps with 3 brightness settings 12W solar panel &amp; 40Wh battery for efficient energy storage</g:description>
       <link>https://elitevoltsystems.com/products/lumn-home-840.html</link>
       <g:image_link>https://elitevoltsystems.com/images/Lumn%20Home%20840.jpg</g:image_link>
       <g:additional_image_link>https://elitevoltsystems.com/images/Lumn%20Home%20840-2.jpg</g:additional_image_link>
@@ -37,7 +37,7 @@
     <item>
       <g:id>p3</g:id>
       <g:title>Lumn Home 1230</g:title>
-      <g:description>LUMN Home 1230lm is designed for large rooms, classrooms, or shared spaces. The system is easy to install, Bluetooth-enabled, and powered by a smart solar hub for uninterrupted lighting. 6-7 hours of runtime at full brightness. Three 410-lumen tube lights. MPPT solar charging for maximum efficiency. Durable LiFePO4 battery with 2000 cycles</g:description>
+      <g:description>LUMN Home 1230lm  is a high-performance, off-grid solar home system designed to provide efficient multi-room lighting and device charging for large residential spaces, classrooms, and small business setups. Designed for large rooms, classrooms, or shared spaces. The system is easy to install, Bluetooth-enabled, and powered by a smart solar hub for uninterrupted lighting. 6-7 hours of runtime at full brightness. Three 410-lumen tube lights. MPPT solar charging for maximum efficiency. Durable LiFePO4 battery with 2000 cycles</g:description>
       <link>https://elitevoltsystems.com/products/lumn-home-1230.html</link>
       <g:image_link>https://elitevoltsystems.com/images/Lumn%20Home%201230.jpg</g:image_link>
       <g:additional_image_link>https://elitevoltsystems.com/images/Lumn%20Home%201230-2.jpg</g:additional_image_link>
@@ -51,7 +51,7 @@
     <item>
       <g:id>p4</g:id>
       <g:title>Solar Barber Shop 06Ah Starter Pack</g:title>
-      <g:description>The Solar Barber Shop 06Ah Starter Pack includes a 20W solar panel, 6Ah lithium battery Hub for energy storage, two cordless haircutters with accessories such as limit combs, a cleaning brush, and lubricating oil, two efficient LED tube lights and a multi-functional torch.</g:description>
+      <g:description>The Solar Barber Shop 06Ah Starter Pack is a specialized, all-in-one productive-use solar home system tailored for running a micro-enterprise barber shop in off-grid or unreliable grid settings. It belongs to the ovCamp™ Series and provides clean, plug-and-play 12V DC power specifically optimized for barbers and small businesses includes a 20W solar panel, 6Ah lithium battery Hub for energy storage, two cordless haircutters with accessories such as limit combs, a cleaning brush, and lubricating oil, two efficient LED tube lights and a multi-functional torch.</g:description>
       <link>https://elitevoltsystems.com/products/solar-barber-shop-06ah-starter-pack.html</link>
       <g:image_link>https://elitevoltsystems.com/images/Solar%20barber%20kit.jpeg</g:image_link>
       <g:additional_image_link>https://elitevoltsystems.com/images/barberkit.jpg</g:additional_image_link>
@@ -1076,8 +1076,8 @@
       <g:title>SRNE all-in-one 3kW low-voltage solar storage</g:title>
       <g:description>An indoor, plug-and-play all-in-one low-voltage hybrid solar storage system designed for residential backup, small commercial applications, and off-grid remote power solutions. It combines a pure sine wave hybrid inverter, an MPPT solar charge controller, and a high-performance lithium battery into a single mobile cabinet.</g:description>
       <link>https://elitevoltsystems.com/products/srne-all-in-one-3kw.html</link>
-      <g:image_link>https://elitevoltsystems.com/images/srne-16-20kw-on.png</g:image_link>
-      <g:additional_image_link>https://elitevoltsystems.com/images/srne-16-20kw-on-1.png</g:additional_image_link>
+      <g:image_link>https://elitevoltsystems.com/images/3k-all-in-1-1.png</g:image_link>
+      <g:additional_image_link>https://elitevoltsystems.com/images/3k-all-in-1-3.png</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>11500.00 GHS</g:price>
@@ -1117,10 +1117,66 @@
       <g:title>SRNE 51.2V 200Ah (SR-EOS10B) LiFePO4 Battery Module</g:title>
       <g:description>A high-capacity, low-voltage lithium iron phosphate (LFP) wall-mounted energy storage battery designed for residential solar systems and backup power applications.</g:description>
       <link>https://elitevoltsystems.com/products/SR-EOS10B.html</link>
-      <g:image_link>https://elitevoltsystems.com/images/SR-EOS10B.png</g:image_link>
+      <g:image_link>https://elitevoltsystems.com/images/SR-EOS10B-1.png</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>26000.00 GHS</g:price>
+      <g:brand>EliteVolt Systems</g:brand>
+      <g:product_type>Batteries &gt; Lithium Batteries</g:product_type>
+      <g:identifier_exists>false</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>p82</g:id>
+      <g:title>Felicitysolar IVGM5048 5kW Solar hybrid Inverter</g:title>
+      <g:description>The Felicitysolar IVGM5048 is an all-in-one 5kW (5,000W / 5,000VA), 48V low-voltage hybrid solar inverter engineered to manage solar power, battery storage, grid electricity, and backup generators in a single weather-resistant unit.</g:description>
+      <link>https://elitevoltsystems.com/products/ivgm5048.html</link>
+      <g:image_link>https://elitevoltsystems.com/images/IVGM5048-1.png</g:image_link>
+      <g:additional_image_link>https://elitevoltsystems.com/images/IVGM5048-2.png</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>12000.00 GHS</g:price>
+      <g:brand>EliteVolt Systems</g:brand>
+      <g:product_type>Inverters &gt; Hybrid Inverters, On/Off-grid Inverters</g:product_type>
+      <g:identifier_exists>false</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>p83</g:id>
+      <g:title>Felicitysolar IVGM6048 6kW Solar hybrid Inverter</g:title>
+      <g:description>The Felicitysolar IVGM6048 is an all-in-one 6kW (6,000W / 6,000VA), 48V low-voltage hybrid solar inverter engineered to manage solar power, battery storage, grid electricity, and backup generators in a single weather-resistant unit.</g:description>
+      <link>https://elitevoltsystems.com/products/ivgm6048.html</link>
+      <g:image_link>https://elitevoltsystems.com/images/IVGM5048-1.png</g:image_link>
+      <g:additional_image_link>https://elitevoltsystems.com/images/IVGM5048-2.png</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>13500.00 GHS</g:price>
+      <g:brand>EliteVolt Systems</g:brand>
+      <g:product_type>Inverters &gt; Hybrid Inverters, On/Off-grid Inverters</g:product_type>
+      <g:identifier_exists>false</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>p84</g:id>
+      <g:title>Felicitysolar FLA48500 25kWh lithium battery</g:title>
+      <g:description>The Felicitysolar FLA48500 is a heavy-duty, floor-mounted 25kWh lithium iron phosphate (LiFePO4) battery system engineered for whole-home energy storage, commercial facilities, and off-grid solar installations.</g:description>
+      <link>https://elitevoltsystems.com/products/fla48500.html</link>
+      <g:image_link>https://elitevoltsystems.com/images/FLA48500-1.png</g:image_link>
+      <g:additional_image_link>https://elitevoltsystems.com/images/FLA48500-2.png</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>47000.00 GHS</g:price>
+      <g:brand>EliteVolt Systems</g:brand>
+      <g:product_type>Batteries &gt; Lithium Batteries</g:product_type>
+      <g:identifier_exists>false</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>p85</g:id>
+      <g:title>Felicitysolar FLA48300 15kWh lithium battery</g:title>
+      <g:description>The Felicitysolar FLA48300 is a floor-mounted 15kWh lithium iron phosphate (LiFePO4) battery system engineered for whole-home energy storage, commercial facilities, and off-grid solar installations.</g:description>
+      <link>https://elitevoltsystems.com/products/fla48300.html</link>
+      <g:image_link>https://elitevoltsystems.com/images/FLA48300-1.png</g:image_link>
+      <g:additional_image_link>https://elitevoltsystems.com/images/FLA48300-2.png</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>27000.00 GHS</g:price>
       <g:brand>EliteVolt Systems</g:brand>
       <g:product_type>Batteries &gt; Lithium Batteries</g:product_type>
       <g:identifier_exists>false</g:identifier_exists>
