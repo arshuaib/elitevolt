@@ -1757,6 +1757,84 @@
             whatsappMsg: "SRNE 51.2V 200Ah (SR-EOS10B) LiFePO4 Battery Module"
         },
 
+        {id: "p82", pageUrl: "products/ivgm5048.html",
+            name: "Felicitysolar IVGM5048 5kW Solar hybrid Inverter",
+            category: "Inverters", subcategory: ["Hybrid Inverters", "On/Off-grid Inverters"],
+            price: 12000,
+            stock: true,
+            mainImg: "images/IVGM5048-1.png",
+            thumbnails: ["images/IVGM5048-2.png","images/IVGM5048-3.png"],
+            description: "The Felicitysolar IVGM5048 is an all-in-one 5kW (5,000W / 5,000VA), 48V low-voltage hybrid solar inverter engineered to manage solar power, battery storage, grid electricity, and backup generators in a single weather-resistant unit.",
+            specs: [
+                "Rated AC Output Power: 5,000W / 5,000VA (230Vac nominal, 50/60Hz)",
+                "Battery System: 48V (40V–60V operating range), compatible with Li-Ion and lead-acid batteries; max 100A charge/discharge current (5,000W max)",
+                "Solar PV Input: Up to 6,500W max recommended PV power; 550V max PV voltage; 100V–500V MPPT voltage range (200V–500V for full load) with 2 MPPT trackers",
+                "Efficiency: Up to 97.6% max efficiency, 97.0% Euro efficiency, and 99.9% MPPT efficiency",
+                "Switching & Expansion: <20ms seamless automatic transfer switching; supports parallel expansion and AC coupling/generator support",
+                "Enclosure & Environment: IP65-rated wall-mounted design with natural cooling; operates from -25°C to 60°C (derating above 45°C)",
+                "Monitoring & Comms: LCD + LED display with WiFi/GPRS monitoring; RS232, RS485, and CAN BMS communication"
+            ],
+            whatsappMsg: "Felicitysolar IVGM5048 5kW Solar hybrid Inverter"
+        },
+
+        {id: "p83", pageUrl: "products/ivgm6048.html",
+            name: "Felicitysolar IVGM6048 6kW Solar hybrid Inverter",
+            category: "Inverters", subcategory: ["Hybrid Inverters", "On/Off-grid Inverters"],
+            price: 13500,
+            stock: true,
+            mainImg: "images/IVGM5048-1.png",
+            thumbnails: ["images/IVGM5048-2.png","images/IVGM5048-3.png","images/IVGM5048-4.png"],
+            description: "The Felicitysolar IVGM6048 is an all-in-one 6kW (6,000W / 6,000VA), 48V low-voltage hybrid solar inverter engineered to manage solar power, battery storage, grid electricity, and backup generators in a single weather-resistant unit.",
+            specs: [
+                "Capacity & Battery: 6 kW / 6 kVA output with a 48V nominal battery system and up to 100A max charging/discharging current.",
+                "Inverter Type: Hybrid inverter (supports solar, battery, grid, and diesel generator energy storage with AC coupling retrofit support).",
+                "Output & Switching: Pure sine wave output at 50/60 Hz with <20 ms seamless switching.",
+                "Cooling & Protection: Intelligent air cooling and IP65 protection rating.",
+                "Monitoring & Expansion: Supports Wi-Fi real-time monitoring and parallel expansion of up to 6 units."
+            ],
+            whatsappMsg: "Felicitysolar IVGM6048 6kW Solar hybrid Inverter"
+        },
+
+        {id: "p84", pageUrl: "products/fla48500.html",
+            name: "Felicitysolar FLA48500 25kWh lithium battery",
+            category: "Batteries", subcategory: "Lithium Batteries",
+            price: 47000,
+            stock: true,
+            mainImg: "images/FLA48500-1.png",
+            thumbnails: ["images/FLA48500-2.png","images/FLA48500-3.png","images/FLA48500-4.png","images/FLA48500-5.png"],
+            description: "The Felicitysolar FLA48500 is a heavy-duty, floor-mounted 25kWh lithium iron phosphate (LiFePO4) battery system engineered for whole-home energy storage, commercial facilities, and off-grid solar installations.",
+            specs: [
+                "Battery Chemistry & Capacity: LiFePO4, 25kWh nominal/usable energy (500Ah)",
+                "Voltage: 51.2V nominal; 44.8–57.6V operating range.",
+                "Charge / Discharge Power & Current: Recommended ≤200A (≤10,000W); peak up to 300A (15,000W) for 15 seconds.",
+                "Depth of Discharge (DOD) & Cycle Life: ≥95% DOD; ≥6,000 cycles (at 0.2C, 25°C, 80% DOD).",
+                "Scalability: Up to 15 units in parallel for a maximum capacity of 375kWh (series connection is not allowed).",
+                "Protection & Monitoring: Built-in smart BMS, breaker, and fuse; IP21 indoor ingress protection; LCD and LED indicators; RS485 and CAN communication.",
+                "Physical & Environmental: 718 × 380 × 990 mm (net weight 218 kg, gross weight 248 kg); charging 0°C to 55°C, discharging -20°C to 60°C."
+            ],
+            whatsappMsg: "Felicitysolar FLA48500 25kWh lithium battery"
+        },
+
+        {id: "p85", pageUrl: "products/fla48300.html",
+            name: "Felicitysolar FLA48300 15kWh lithium battery",
+            category: "Batteries", subcategory: "Lithium Batteries",
+            price: 27000,
+            stock: true,
+            mainImg: "images/FLA48300-1.png",
+            thumbnails: ["images/FLA48300-2.png","images/FLA48300-3.png"],
+            description: "The Felicitysolar FLA48300 is a floor-mounted 15kWh lithium iron phosphate (LiFePO4) battery system engineered for whole-home energy storage, commercial facilities, and off-grid solar installations.",
+            specs: [
+                "Nominal Capacity: 15 kWh (300 Ah) at 51.2 V nominal (44.8–57.6 V operating range)",
+                "Battery Chemistry: LiFePO4 with ≥95% depth of discharge (DoD)",
+                "Charge / Discharge Power: ≤7,500 W recommended; up to 10,000 W max (15s)",
+                "Lifespan & Warranty: ≥6,000 cycles (at 0.2C, 25°C, 80% DoD) and a 7-year manufacturer warranty",
+                "Scalability: Up to 15 parallel units (up to 225 kWh total)",
+                "Physical & Protection: Floor-mounted (or movable floor-mounted), 135 kg net weight, 480 × 1100 × 300 mm dimensions, IP21 rating",
+                "Monitoring & Safety: Built-in smart BMS, breaker, fuse, LCD display, built-in Wi-Fi monitoring, and CAN/RS485 communication"
+            ],
+            whatsappMsg: "Felicitysolar FLA48300 15kWh lithium battery"
+        },
+
     ];
 
     // Pagination settings
