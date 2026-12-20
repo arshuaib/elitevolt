@@ -5,6 +5,9 @@
 
 /* v9 product pages: compact, touch-friendly mobile layout */
 .product-page-link { min-height:44px; }
+.product.product-solar-package { grid-template-columns:minmax(0, 1fr) !important; }
+.product-solar-package .gallery { width:100%; max-width:900px; margin-inline:auto; }
+.product-solar-package .gallery img:first-child { height:clamp(220px, 38vw, 420px); }
 @media(max-width:700px){
   body { overflow-x:hidden; }
   .site-nav .nav-inner { width:100%; }
@@ -30,6 +33,10 @@
 .product-specs, .product-specs ul, .product-specs li { min-width:0; max-width:100%; }
 .product-gallery-stage { width:100%; }
 .product-gallery img.product-gallery-main { object-fit:contain !important; }
+.gallery img[src*="iphone-17.png"]:first-child,
+.product-gallery img.product-gallery-main[src*="iphone-17.png"] {
+  transform:scale(3.1);
+}
 .product-specs ul { list-style:none; padding-left:0; }
 .product-specs li { overflow-wrap:anywhere; }
 
