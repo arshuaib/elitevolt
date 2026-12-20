@@ -1835,6 +1835,171 @@
             whatsappMsg: "Felicitysolar FLA48300 15kWh lithium battery"
         },
 
+        {
+            id: "p142",
+            pageUrl: "products/12kw-solar-system-package.html",
+            name: "EVS Silver (Standard) 12kW Solar Package",
+            category: "EVS Regular",
+            subcategory: "EVS Silver (Standard)",
+            price: 98000,
+            stock: true,
+            mainImg: "images/12kw-solar-package.png",
+            thumbnails: [],
+            description: "The EVS Silver (Standard) is a complete hybrid solar package for homes and businesses. It includes 20 × 620 W solar panels (12.4 kWp), one 12 kW hybrid inverter, one 16 kWh LiFePO₄ battery and the required system accessories. Package price is GH₵98,000 and includes installation; delivery is excluded.",
+            specs: [
+                "Solar array: 20 × 620 W panels, 12.4 kWp total",
+                "Hybrid inverter: 1 × 12 kW",
+                "Battery storage: 1 × 16 kWh lithium iron phosphate (LiFePO₄)",
+                "Included: all required system accessories and professional installation",
+                "Delivery: excluded from the package price"
+            ],
+            detailSections: [
+                {
+                    heading: "A complete hybrid solar system",
+                    paragraphs: [
+                        "This package combines a 12.4 kWp solar array with a 12 kW hybrid inverter and 16 kWh of LiFePO₄ battery storage. The panel array can serve daytime loads and charge the battery when sunlight is available; stored energy can support selected loads after sunset or during an outage.",
+                        "The package is designed for homes and small businesses that need to operate several appliances together while reducing reliance on grid or generator power. Actual solar production and savings depend on site conditions, shading, installation design and how energy is used."
+                    ]
+                },
+                {
+                    heading: "Package benefits",
+                    items: [
+                        "20 × 620 W panels provide a 12.4 kWp solar array for daytime generation and battery charging.",
+                        "The 12 kW inverter can supply combined running loads up to its rated output, subject to the selected inverter's phase, surge capability and installation design.",
+                        "The 16 kWh LiFePO₄ battery stores energy for evening use and backup during grid interruptions.",
+                        "A hybrid design coordinates solar, battery storage and mains supply where configured.",
+                        "Required system accessories and professional installation are included in the package price."
+                    ]
+                },
+                {
+                    heading: "Appliances it can run together",
+                    paragraphs: [
+                        "The inverter can support combinations of refrigerators, lights, televisions, fans, computers, air conditioners, washing machines and water pumps when their combined running demand stays within the 12 kW inverter rating. High-power appliances and motor start-up surges can use capacity quickly, so check each appliance nameplate and the inverter's surge rating before combining loads."
+                    ],
+                    table: {
+                        headings: ["Illustrative simultaneous load mix", "Approx. average load", "Battery-only estimate"],
+                        rows: [
+                            ["Refrigerator, 2 TVs, 8 LED lights, 4 fans, router and laptop", "≈ 1 kW", "≈ 12.8 hours"],
+                            ["One 1.5 hp AC, refrigerator, TV, lights, 3 fans and small electronics", "≈ 3 kW", "≈ 4.3 hours"],
+                            ["Two 1.5 hp ACs, refrigerator, lighting, TV, fans and a small water pump", "≈ 6 kW", "≈ 2.1 hours"],
+                            ["Several ACs with kitchen or laundry appliances and everyday loads", "≈ 9 kW", "≈ 1.4 hours"]
+                        ]
+                    }
+                },
+                {
+                    heading: "Estimated battery duration",
+                    paragraphs: [
+                        "Runtime estimates use approximately 80% of the 16 kWh battery capacity as energy available to AC loads (about 12.8 kWh after reserve and conversion allowance), with no solar charging during the estimate. Actual duration varies with appliance nameplate power, cycling, start-up surges, battery settings and age. Daytime solar production can extend operation, but output changes with sunlight, roof direction, shading and weather."
+                    ],
+                    table: {
+                        headings: ["Average combined load", "Estimated battery duration"],
+                        rows: [
+                            ["1 kW", "≈ 12.8 hours"],
+                            ["2 kW", "≈ 6.4 hours"],
+                            ["4 kW", "≈ 3.2 hours"],
+                            ["6 kW", "≈ 2.1 hours"],
+                            ["8 kW", "≈ 1.6 hours"],
+                            ["10 kW", "≈ 1.3 hours"]
+                        ]
+                    }
+                },
+                {
+                    heading: "Price and what is included",
+                    paragraphs: [
+                        "The package price is GH₵98,000. It includes the listed solar panels, hybrid inverter, LiFePO₄ battery, all required system accessories and installation. Delivery is not included and is charged separately."
+                    ]
+                }
+            ],
+            whatsappMsg: "EVS Silver (Standard) 12kW Solar Package"
+        },
+
+        ...(() => {
+            const families = {
+                xr: ["iPhone XR", "6.1-inch Liquid Retina HD LCD", "A12 Bionic", "12MP Wide", "4G LTE", "images/iphone-xr.png", "https://support.apple.com/en-us/111868"],
+                xsmax: ["iPhone XS Max", "6.5-inch Super Retina HD OLED", "A12 Bionic", "Dual 12MP Wide and Telephoto", "4G LTE", "images/iphone-xr.png", "https://support.apple.com/en-gb/111880"],
+                i11: ["iPhone 11", "6.1-inch Liquid Retina HD LCD", "A13 Bionic", "Dual 12MP Ultra Wide and Wide", "4G LTE", "images/iphone-11.png", "https://support.apple.com/en-us/111865"],
+                i11pro: ["iPhone 11 Pro", "5.8-inch Super Retina XDR OLED", "A13 Bionic", "Triple 12MP Ultra Wide, Wide and Telephoto", "4G LTE", "images/iphone-11.png", "https://support.apple.com/en-us/111879"],
+                i11pm: ["iPhone 11 Pro Max", "6.5-inch Super Retina XDR OLED", "A13 Bionic", "Triple 12MP Ultra Wide, Wide and Telephoto", "4G LTE", "images/iphone-11.png", "https://support.apple.com/en-us/108044"],
+                i12mini: ["iPhone 12 mini", "5.4-inch Super Retina XDR OLED", "A14 Bionic", "Dual 12MP Wide and Ultra Wide", "5G", "images/iphone-12.png", "https://support.apple.com/en-us/111877"],
+                i12: ["iPhone 12", "6.1-inch Super Retina XDR OLED", "A14 Bionic", "Dual 12MP Main and Ultra Wide", "5G", "images/iphone-12.png", "https://support.apple.com/en-us/111876"],
+                i12pro: ["iPhone 12 Pro", "6.1-inch Super Retina XDR OLED", "A14 Bionic", "Triple 12MP camera system with LiDAR", "5G", "images/iphone-12.png", "https://support.apple.com/en-us/108044"],
+                i12pm: ["iPhone 12 Pro Max", "6.7-inch Super Retina XDR OLED", "A14 Bionic", "Triple 12MP camera system with LiDAR", "5G", "images/iphone-12.png", "https://support.apple.com/en-us/111874"],
+                i13: ["iPhone 13", "6.1-inch Super Retina XDR OLED", "A15 Bionic", "Dual 12MP Main and Ultra Wide", "5G", "images/iphone-13.png", "https://support.apple.com/en-us/111872"],
+                i13pro: ["iPhone 13 Pro", "6.1-inch Super Retina XDR OLED with ProMotion", "A15 Bionic", "Triple 12MP camera system with LiDAR", "5G", "images/iphone-13.png", "https://support.apple.com/en-us/108044"],
+                i13pm: ["iPhone 13 Pro Max", "6.7-inch Super Retina XDR OLED with ProMotion", "A15 Bionic", "Triple 12MP camera system with LiDAR", "5G", "images/iphone-13.png", "https://support.apple.com/en-us/108044"],
+                i14: ["iPhone 14", "6.1-inch Super Retina XDR OLED", "A15 Bionic", "Dual 12MP Main and Ultra Wide", "5G", "images/iphone-14.png", "https://support.apple.com/en-us/111850"],
+                i14plus: ["iPhone 14 Plus", "6.7-inch Super Retina XDR OLED", "A15 Bionic", "Dual 12MP Main and Ultra Wide", "5G", "images/iphone-14.png", "https://support.apple.com/en-us/108044"],
+                i14pro: ["iPhone 14 Pro", "6.1-inch Super Retina XDR OLED with ProMotion", "A16 Bionic", "48MP Main, 12MP Ultra Wide and 12MP Telephoto", "5G", "images/iphone-14.png", "https://support.apple.com/en-us/108044"],
+                i14pm: ["iPhone 14 Pro Max", "6.7-inch Super Retina XDR OLED with ProMotion", "A16 Bionic", "48MP Main, 12MP Ultra Wide and 12MP Telephoto", "5G", "images/iphone-14.png", "https://support.apple.com/en-us/108044"],
+                i15: ["iPhone 15", "6.1-inch Super Retina XDR OLED with Dynamic Island", "A16 Bionic", "48MP Main and 12MP Ultra Wide", "5G; USB-C", "images/iphone-15.png", "https://support.apple.com/en-us/111831"],
+                i15plus: ["iPhone 15 Plus", "6.7-inch Super Retina XDR OLED with Dynamic Island", "A16 Bionic", "48MP Main and 12MP Ultra Wide", "5G; USB-C", "images/iphone-15.png", "https://support.apple.com/en-us/108044"],
+                i15pro: ["iPhone 15 Pro", "6.1-inch Super Retina XDR OLED with ProMotion", "A17 Pro", "48MP Main, 12MP Ultra Wide and Telephoto", "5G; USB-C", "images/iphone-15.png", "https://support.apple.com/en-us/108044"],
+                i15pm: ["iPhone 15 Pro Max", "6.7-inch Super Retina XDR OLED with ProMotion", "A17 Pro", "48MP Main, 12MP Ultra Wide and 5x Telephoto", "5G; USB-C", "images/iphone-15.png", "https://support.apple.com/en-us/111828"],
+                i16: ["iPhone 16", "6.1-inch Super Retina XDR OLED with Dynamic Island", "A18", "48MP Fusion Main and 12MP Ultra Wide", "5G; USB-C", "images/iphone-16.png", "https://support.apple.com/en-us/121029"],
+                i16plus: ["iPhone 16 Plus", "6.7-inch Super Retina XDR OLED with Dynamic Island", "A18", "48MP Fusion Main and 12MP Ultra Wide", "5G; USB-C", "images/iphone-16.png", "https://support.apple.com/en-us/108044"],
+                i16pro: ["iPhone 16 Pro", "6.3-inch Super Retina XDR OLED with ProMotion", "A18 Pro", "48MP Main, 48MP Ultra Wide and 12MP 5x Telephoto", "5G; USB-C", "images/iphone-16.png", "https://support.apple.com/en-us/121031"],
+                i16pm: ["iPhone 16 Pro Max", "6.9-inch Super Retina XDR OLED with ProMotion", "A18 Pro", "48MP Main, 48MP Ultra Wide and 12MP 5x Telephoto", "5G; USB-C", "images/iphone-16.png", "https://support.apple.com/en-us/121032"],
+                i17: ["iPhone 17", "6.3-inch Super Retina XDR OLED with ProMotion", "A19", "48MP dual Fusion camera system", "5G; USB-C", "images/iphone-17.png", "https://support.apple.com/en-us/125089"],
+                i17air: ["iPhone 17 Air", "6.5-inch Super Retina XDR OLED", "A19 Pro", "48MP Fusion Main", "5G; USB-C", "images/iphone-17.png", "https://support.apple.com/en-ie/125092"],
+                i17pro: ["iPhone 17 Pro", "6.3-inch Super Retina XDR OLED with ProMotion", "A19 Pro", "48MP Pro Fusion camera system", "5G; USB-C", "images/iphone-17.png", "https://support.apple.com/en-us/108044"],
+                i17pm: ["iPhone 17 Pro Max", "6.9-inch Super Retina XDR OLED with ProMotion", "A19 Pro", "48MP Pro Fusion camera system", "5G; USB-C", "images/iphone-17.png", "https://support.apple.com/en-us/108044"],
+                i18pro: ["iPhone 18 Pro", "6.3-inch Super Retina XDR OLED with ProMotion", "A20 Pro", "48MP Pro Fusion camera system", "5G; USB-C; eSIM only", "images/iphone-18-pro-max.jpg", "https://www.apple.com/iphone-18-pro/specs/"],
+                i18pm: ["iPhone 18 Pro Max", "6.9-inch Super Retina XDR OLED with ProMotion", "A20 Pro", "48MP Pro Fusion camera system", "5G; USB-C; eSIM only", "images/iphone-18-pro-max.jpg", "https://support.apple.com/en-lamr/148591"]
+            };
+            const variants = [
+                ["p86","xr","64GB",1850,"used","iphone-xr-uk-used"], ["p95","xr","128GB",2100,"used"],
+                ["p96","xsmax","64GB",2000,"used"], ["p97","xsmax","256GB",2500,"used"],
+                ["p87","i11","64GB",2250,"used","iphone-11-uk-used"], ["p98","i11","128GB",2500,"used"], ["p99","i11","256GB",3000,"used"],
+                ["p100","i11pro","64GB",2900,"used"], ["p101","i11pro","256GB",3200,"used"],
+                ["p102","i11pm","64GB",2800,"used"], ["p103","i11pm","256GB",3500,"used"],
+                ["p104","i12mini","64GB",2200,"used"], ["p105","i12mini","128GB",2500,"used"],
+                ["p88","i12","64GB",2700,"used","iphone-12-uk-used"], ["p106","i12","128GB",3000,"used"],
+                ["p107","i12pro","128GB",3500,"used"], ["p108","i12pro","256GB",3700,"used"],
+                ["p109","i12pm","128GB",4500,"used"], ["p110","i12pm","256GB",4700,"used"], ["p111","i12pm","512GB",5000,"used"],
+                ["p89","i13","128GB",3600,"used","iphone-13-uk-used"], ["p112","i13","256GB",4000,"used"],
+                ["p113","i13pro","128GB",4800,"used"], ["p114","i13pro","256GB",5000,"used"],
+                ["p115","i13pm","128GB",5500,"used"], ["p116","i13pm","256GB",6000,"used"],
+                ["p90","i14","128GB",4200,"used","iphone-14-uk-used"], ["p117","i14","256GB",4700,"used"],
+                ["p118","i14plus","128GB",4900,"used"],
+                ["p119","i14pro","128GB",6200,"used"], ["p120","i14pro","256GB",6500,"used"],
+                ["p121","i14pm","128GB",7400,"used"], ["p122","i14pm","256GB",7700,"used"],
+                ["p91","i15","128GB",6000,"used","iphone-15-uk-used"], ["p123","i15","256GB",6500,"used"],
+                ["p124","i15pro","128GB",7500,"used"], ["p125","i15pro","256GB",8500,"used"],
+                ["p126","i15pm","256GB",9500,"used"], ["p127","i15pm","512GB",9800,"used"],
+                ["p92","i16","128GB",7800,"used","iphone-16-uk-used"], ["p128","i16","256GB",8500,"used"],
+                ["p129","i16plus","128GB",8500,"used"], ["p130","i16plus","256GB",9300,"used"],
+                ["p131","i16pro","128GB",9500,"used"], ["p132","i16pro","256GB",10500,"used"], ["p133","i16pm","256GB",11500,"used"],
+                ["p93","i17","256GB",9200,"used","iphone-17-uk-used"], ["p134","i17air","256GB",10700,"used"],
+                ["p135","i17pro","256GB",13500,"used"], ["p136","i17pm","256GB",15000,"used"],
+                ["p137","i17","256GB",11500,"new"], ["p138","i17air","256GB",12000,"new"],
+                ["p139","i17pm","256GB",17700,"new"], ["p140","i17pm","512GB",19000,"new"],
+                ["p141","i18pro","256GB",19000,"new"], ["p94","i18pm","256GB",21000,"new","iphone-18-pro-max-uk-used"]
+            ];
+            return variants.map(variant => {
+                const family = families[variant[1]], condition = variant[4], storage = variant[2];
+                const label = condition === "new" ? "Fresh in Box" : "UK Used";
+                const modelSlug = family[0].toLowerCase().replace(/^iphone\s+/, "iphone-").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+                const slug = variant[5] || (modelSlug + "-" + storage.toLowerCase() + "-" + (condition === "new" ? "fresh-in-box" : "uk-used"));
+                const note = condition === "new"
+                    ? "Fresh in box."
+                    : "UK-used stock; no accessories are included. Cosmetic grade, battery health and colour vary by unit. Confirm the exact unit before ordering.";
+                const colourNote = variant[1] === "i18pm" ? " Price depends on colour; confirm the final amount before purchase." : "";
+                return {
+                    id: variant[0], pageUrl: "products/" + slug + ".html",
+                    name: "Apple " + family[0] + " " + storage + " (" + label + ")",
+                    brand: "Apple", category: "Electronics", subcategory: "Mobile Phones",
+                    condition: condition, price: variant[3], stock: true, mainImg: family[5], thumbnails: [],
+                    description: note + " Apple " + family[0] + " with " + storage + " storage." + colourNote,
+                    specs: [
+                        "Model: " + family[0], "Storage: " + storage, "Condition: " + label + (condition === "used" ? "; unit health and cosmetic grade vary" : ""),
+                        "Display: " + family[1], "Chip: " + family[2], "Rear cameras: " + family[3],
+                        "Network / connection: " + family[4], "Apple specifications: " + family[6]
+                    ],
+                    whatsappMsg: label + " Apple " + family[0] + " " + storage
+                };
+            });
+        })(),
+
     ];
 
     // Pagination settings
@@ -1844,6 +2009,7 @@
     let currentPage = Number.isFinite(pageFromUrl) && pageFromUrl > 0 ? pageFromUrl : 1;
     let currentSearchTerm = (urlParameters.get('q') || urlParameters.get('search') || '').trim();
     let currentCategory = "All";
+    let currentCollection = (urlParameters.get("collection") || "solar-products").trim();
     let currentSubcategory = "All";
     let currentSort = "default";
     let currentStock = "all";
@@ -1907,6 +2073,29 @@
         const subcategories = getProductSubcategories(product);
         if (!subcategories.length) return categories;
         return categories.flatMap(category => [`${category} > ${subcategories.join(', ')}`]);
+    }
+
+    const collectionMatchers = {
+        "solar-products": product => !getProductCategories(product).some(value => /electronics/i.test(value)),
+        "electronics": product => getProductCategories(product).some(value => /electronics/i.test(value)) || getProductSubcategories(product).some(value => /mobile phones/i.test(value)),
+        "solar-packages": product => /kit|package|starter pack|home system|bundle|solar system/i.test([product.name, ...getProductCategories(product), ...getProductSubcategories(product)].join(" ")),
+        "electrical-products": product => /electrical|switch|breaker|fuse|ats|distribution board|cable|socket|isolator|surge|protection|meter|wiring|connector/i.test([product.name, ...getProductCategories(product), ...getProductSubcategories(product)].join(" ")),
+        "batteries": product => /battery|batteries/i.test([product.name, ...getProductCategories(product), ...getProductSubcategories(product)].join(" ")),
+        "lighting-fans": product => /light(ing)?|lamp|fan/i.test([product.name, ...getProductCategories(product), ...getProductSubcategories(product)].join(" "))
+    };
+    if (!collectionMatchers[currentCollection]) currentCollection = "solar-products";
+
+    function renderCollectionTiles() {
+        const wrapper = document.getElementById("shopCollections");
+        if (!wrapper) return;
+        wrapper.querySelectorAll("[data-collection]").forEach(button => {
+            const collection = button.dataset.collection;
+            const matches = productsData.filter(product => collectionMatchers[collection]?.(product));
+            button.classList.toggle("is-active", collection === currentCollection);
+            button.setAttribute("aria-pressed", collection === currentCollection ? "true" : "false");
+            const count = button.querySelector("[data-collection-count]");
+            if (count) count.textContent = `${matches.length} ${matches.length === 1 ? "product" : "products"}`;
+        });
     }
 
     function renderPriceMarkup(product) {
@@ -2141,11 +2330,12 @@
         });
         const matchesCategory = currentCategory === "All" || getProductCategories(product).includes(currentCategory);
         const matchesSubcategory = currentSubcategory === "All" || getProductSubcategories(product).includes(currentSubcategory);
+        const matchesCollection = collectionMatchers[currentCollection]?.(product) ?? true;
         const matchesStock = currentStock === "all" || (currentStock === "in" ? product.stock : !product.stock);
         const maxPrice = Number(currentMaxPrice);
         const matchesPrice = !currentMaxPrice || (!Number.isNaN(maxPrice) && Number(product.price) <= maxPrice);
         const matchesWishlist = !currentWishlistOnly || getWishlist().includes(product.id);
-        return matchesSearch && matchesCategory && matchesSubcategory && matchesStock && matchesPrice && matchesWishlist;
+        return matchesCollection && matchesSearch && matchesCategory && matchesSubcategory && matchesStock && matchesPrice && matchesWishlist;
     });
 
     const compareAlphabetically = (a, b) => a.localeCompare(b, 'en', { sensitivity: 'base', numeric: true });
@@ -2164,7 +2354,8 @@
         if (!select) return;
         const selectedValue = select.value || currentCategory;
         const compareAlphabetically = (a, b) => a.localeCompare(b, 'en', { sensitivity: 'base', numeric: true });
-        const categories = [...new Set(productsData.flatMap(getProductCategories))]
+        const collectionProducts = productsData.filter(product => collectionMatchers[currentCollection]?.(product) ?? true);
+        const categories = [...new Set(collectionProducts.flatMap(getProductCategories))]
             .sort(compareAlphabetically);
         const options = categories.map(category => `<option value="${escapeHtml(category)}">${escapeHtml(category)}</option>`).join('');
         select.innerHTML = `<option value="All">All Categories</option>${options}`;
@@ -2176,7 +2367,8 @@
     function renderSubcategoryOptions(select, category) {
         if (!select) return;
         const compareAlphabetically = (a, b) => a.localeCompare(b, 'en', { sensitivity: 'base', numeric: true });
-        const subcategories = category === 'All' ? [] : [...new Set(productsData
+        const collectionProducts = productsData.filter(product => collectionMatchers[currentCollection]?.(product) ?? true);
+        const subcategories = category === 'All' ? [] : [...new Set(collectionProducts
             .filter(product => getProductCategories(product).includes(category))
             .flatMap(getProductSubcategories))].sort(compareAlphabetically);
 
@@ -2207,6 +2399,7 @@
     function syncShopPageUrl() {
         if (!document.getElementById('productsGrid')) return;
         const url = new URL(window.location.href);
+        url.searchParams.set('collection', currentCollection);
         if (currentPage > 1) url.searchParams.set('page', String(currentPage));
         else url.searchParams.delete('page');
         window.history.replaceState(window.history.state, '', `${url.pathname}${url.search}${url.hash}`);
@@ -2806,6 +2999,25 @@
 
     const wishlistToggleBtn = document.getElementById("wishlistToggleBtn");
 
+    renderCollectionTiles();
+    document.getElementById("shopCollections")?.addEventListener("click", function(event) {
+        const button = event.target.closest("[data-collection]");
+        if (!button) return;
+        currentCollection = button.dataset.collection;
+        currentCategory = "All";
+        currentSubcategory = "All";
+        currentWishlistOnly = false;
+        if (wishlistToggleBtn) {
+            wishlistToggleBtn.classList.remove("active");
+            wishlistToggleBtn.setAttribute("aria-pressed", "false");
+            wishlistToggleBtn.innerHTML = '<i class="far fa-heart"></i> Wishlist';
+        }
+        renderCategoryOptions(categoryFilter);
+        renderSubcategoryOptions(subcategoryFilter, currentCategory);
+        renderCollectionTiles();
+        currentPage = 1;
+        renderProducts();
+    });
     renderCategoryOptions(categoryFilter);
     renderSubcategoryOptions(subcategoryFilter, currentCategory);
     categoryFilter?.addEventListener("change", function() {
