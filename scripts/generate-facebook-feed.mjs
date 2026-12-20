@@ -60,7 +60,7 @@ const rows = products.map((product) => {
     title,
     description,
     availability: product.stock === true ? 'in stock' : 'out of stock',
-    condition: 'new',
+    condition: product.condition === 'used' ? 'used' : 'new',
     price: `${regularPrice.toFixed(2)} GHS`,
     sale_price: salePrice === null ? '' : `${salePrice.toFixed(2)} GHS`,
     link: new URL(pagePath, siteOrigin).href,
